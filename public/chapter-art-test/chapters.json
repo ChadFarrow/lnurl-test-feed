@@ -1,0 +1,20 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Chapter 1",
+      "img": "https://podtards.com/0d8ea330146cd6b171703260f0e2e8e42e6a885b1c2b248bc4d003ac7d19dad9"
+    },
+    {
+      "startTime": 60,
+      "title": "Chapter 2",
+      "img": "https://podtards.com/303ed34055580f75ea7a36e9f62c075faf34ebb12f0e1f9a9d8a24f23b647ab5"
+    },
+    {
+      "startTime": 120,
+      "title": "Chapter 3",
+      "img": "https://podtards.com/ad43dd693e2c7e3123b42b3528d770a0ca523c5aba3b9ec377e536c70492c7cb"
+    }
+  ]
+}
