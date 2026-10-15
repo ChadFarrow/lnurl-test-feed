@@ -4,17 +4,37 @@
     {
       "startTime": 0,
       "title": "Chapter 1",
-      "img": "https://podtards.com/0d8ea330146cd6b171703260f0e2e8e42e6a885b1c2b248bc4d003ac7d19dad9"
+      "img": "https://raw.githubusercontent.com/ChadFarrow/lnurl-test-feed/main/public/chapter-art-test/images/001.jpg"
     },
     {
       "startTime": 60,
       "title": "Chapter 2",
-      "img": "https://podtards.com/303ed34055580f75ea7a36e9f62c075faf34ebb12f0e1f9a9d8a24f23b647ab5"
+      "img": "https://raw.githubusercontent.com/ChadFarrow/lnurl-test-feed/main/public/chapter-art-test/images/002.jpg"
     },
     {
       "startTime": 120,
       "title": "Chapter 3",
-      "img": "https://podtards.com/ad43dd693e2c7e3123b42b3528d770a0ca523c5aba3b9ec377e536c70492c7cb"
+      "img": "https://raw.githubusercontent.com/ChadFarrow/lnurl-test-feed/main/public/chapter-art-test/images/003.jpg"
+    },
+    {
+      "startTime": 180,
+      "title": "Chapter 4",
+      "img": "https://raw.githubusercontent.com/ChadFarrow/lnurl-test-feed/main/public/chapter-art-test/images/004.jpg"
+    },
+    {
+      "startTime": 240,
+      "title": "Chapter 5",
+      "img": "https://raw.githubusercontent.com/ChadFarrow/lnurl-test-feed/main/public/chapter-art-test/images/005.jpg"
+    },
+    {
+      "startTime": 300,
+      "title": "Chapter 6",
+      "img": "https://raw.githubusercontent.com/ChadFarrow/lnurl-test-feed/main/public/chapter-art-test/images/006.jpg"
+    },
+    {
+      "startTime": 360,
+      "title": "Chapter 7",
+      "img": "https://raw.githubusercontent.com/ChadFarrow/lnurl-test-feed/main/public/chapter-art-test/images/007.jpg"
     }
   ]
 }

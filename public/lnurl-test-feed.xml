@@ -125,12 +125,12 @@
     <!-- Episode 4: Rotating chapter art test (Bowl After Bowl) -->
     <item>
       <title>LNURL Test Episode 4 Rotating Chapter Art Test</title>
-      <description>Three chapters, one image each minute. A voice says the chapter number at each change.</description>
+      <description>Seven chapters, one image each minute. A voice says the chapter number at each change.</description>
       <pubDate>Thu, 15 Oct 2026 23:30:00 GMT</pubDate>
       <guid isPermaLink="false">5b0c8f3e-6d7a-4c1e-9f2b-8a4d3e7c1b60</guid>
-      <itunes:image href="https://podtards.com/0d8ea330146cd6b171703260f0e2e8e42e6a885b1c2b248bc4d003ac7d19dad9" />
-      <enclosure url="https://raw.githubusercontent.com/ChadFarrow/lnurl-test-feed/main/public/chapter-art-test/bab-chapter-test.mp3" length="1520607" type="audio/mpeg"/>
-      <itunes:duration>00:03:10</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/ChadFarrow/lnurl-test-feed/main/public/chapter-art-test/images/001.jpg" />
+      <enclosure url="https://raw.githubusercontent.com/ChadFarrow/lnurl-test-feed/main/public/chapter-art-test/bab-chapter-test.mp3" length="3440503" type="audio/mpeg"/>
+      <itunes:duration>00:07:10</itunes:duration>
       <podcast:episode>4</podcast:episode>
       <podcast:person href="https://github.com/ChadFarrow" img="https://imgur.com/OrnzJGW.jpg" group="Creative Direction" role="Technical Director">ChadF</podcast:person>
       <podcast:chapters url="https://raw.githubusercontent.com/ChadFarrow/lnurl-test-feed/main/public/chapter-art-test/chapters.json" type="application/json+chapters" />
